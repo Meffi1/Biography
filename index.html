@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skipe666 - Портфолио</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav>
+        <div class="container">
+            <h2 class="logo">Skipe666</h2>
+            <ul>
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Главная секция -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Привет, я <span class="highlight">Skipe666</span></h1>
+                <p>Начинающий специалист в области программирования и кибербезопасности</p>
+                <div class="buttons">
+                    <a href="#projects" class="btn primary">Мои проекты</a>
+                    <a href="#contact" class="btn secondary">Связаться</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Тут будет твое фото -->
+                <div class="avatar">👨💻</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Обо мне -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Обо мне</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Моя история</h3>
+                    <p>Здесь напиши о себе: Я программист из РФ, моя цель попасть в американский университет по кибербезопасности</p>
+                    
+                    <h3>Образование</h3>
+                    <ul>
+                        <li>Самообразование: Язык Kotlin, основы кибербезопасности, инструменты.</li>
+                    </ul>
+
+                    <h3>Интересы</h3>
+                    <p>Кибербезопасность, программирование, сетевые технологии, </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Тут будут другие секции -->
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<!-- Навыки -->
+<section id="skills" class="skills">
+    <div class="container">
+        <h2>Мои навыки</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3>💻 Программирование</h3>
+                <div class="skill-list">
+                    <div class="skill-item">
+                        <span>Python</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>HTML/CSS</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 70%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>JavaScript</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 60%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>🔐 Кибербезопасность</h3>
+                <div class="skill-list">
+                    <div class="skill-item">
+                        <span>Сетевая безопасность</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>Анализ уязвимостей</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 70%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>Penetration Testing</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 65%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Проекты -->
+<section id="projects" class="projects">
+    <div class="container">
+        <h2>Мои проекты</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="project-placeholder">🔍</div>
+                </div>
+                <div class="project-info">
+                    <h3>Network Security Scanner</h3>
+                    <p>GUI приложение для сканирования сети и обнаружения открытых портов с многопоточностью.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Tkinter</span>
+                        <span class="tech-tag">Threading</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">GitHub</a>
+                        <a href="#" class="project-link">Демо</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- другие проекты здесь -->
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="project-placeholder">🎯</div>
+                </div>
+                <div class="project-info">
+                    <h3>encoder</h3>
+                    <p>Шифрует данные для безопасности, а так же, разшифровывает их обратно.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Технологии</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Контакты -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2>Свяжитесь со мной</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Давайте работать вместе!</h3>
+                <p>Всегда открыт для новых возможностей и интересных проектов.</p>
+                
+                <div class="contact-items">
+                    <div class="contact-item">
+                        <span>📧 Email:</span>
+                        <a href="skritov102@mail.ru">skritov102@mail.ru</a>
+                    </div>
+                    <div class="contact-item">
+                        <span>💼 GitHub:</span>
+                        <a href="https://github.com/Meffi1" target="_blank">github.com/Meffi1</a>
+                    </div>
+                    <div class="contact-item">
+                        <span>📱 Telegram:</span>
+                        <a href="https://t.me/Alders0ns" target="_blank">@Alders0ns</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <form id="contactForm">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="email" placeholder="Ваш email" required>
+                    <textarea placeholder="Ваше сообщение" rows="5" required></textarea>
+                    <button type="submit" class="btn primary">Отправить сообщение</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2024 Skipe666. Все права защищены.</p>
+        <p>Сделано с ❤️ и большим количеством кода</p>
+    </div>
+</footer>
